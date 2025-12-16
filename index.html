@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech-Assist Giovani | Supporto Tecnologico Facile e Veloce</title>
+    <style>
+        /* CSS Integrato */
+        :root {
+            --primary-color: #007BFF;
+            --secondary-color: #28a745;
+            --light-bg: #f8f9fa;
+            --dark-text: #343a40;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: var(--dark-text);
+            background-color: white;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        /* Header e Navigazione */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            margin-top: 5px;
+            font-size: 1.2em;
+        }
+
+        /* Sezione Eroi (Hero) */
+        .hero {
+            background-color: var(--light-bg);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .hero h2 {
+            color: var(--primary-color);
+            font-size: 2em;
+        }
+
+        .hero .cta-button {
+            display: inline-block;
+            padding: 10px 30px;
+            margin-top: 20px;
+            background-color: var(--secondary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+        }
+
+        .hero .cta-button:hover {
+            background-color: #1e7e34;
+        }
+
+        /* Sezione Servizi */
+        #servizi {
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        #servizi h2 {
+            margin-bottom: 30px;
+            color: var(--dark-text);
+        }
+
+        .service-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+
+        .service-card {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            width: 100%;
+            max-width: 300px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: left;
+            transition: transform 0.2s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+
+        /* Footer e Contatti */
+        footer {
+            background-color: var(--dark-text);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        /* Media Queries per Responsività */
+        @media (max-width: 768px) {
+            .service-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Tech-Assist Giovani</h1>
+            <p>Supporto Tecnologico Facile e Veloce per la Comunità</p>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Non farti più confondere dalla Tecnologia!</h2>
+            <p>Sono Ghellere Lorenzo, il tuo "Nipote Digitale". Offro assistenza e lezioni pratiche per anziani e persone meno esperte su smartphone, PC e tablet, direttamente a casa tua.</p>
+            <a href="#contatti" class="cta-button">Contattami Ora per un Aiuto!</a>
+        </div>
+    </section>
+
+    <section id="servizi">
+        <div class="container">
+            <h2>I Nostri Servizi Principali</h2>
+            <div class="service-grid">
+                
+                <div class="service-card">
+                    <h3>Configurazione Base ⚙️</h3>
+                    <p>Aiuto con l'impostazione di nuovi dispositivi (telefono, tablet, stampante) e installazione delle app essenziali (WhatsApp, Email).</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Lezioni Digitali 🧑‍🏫</h3>
+                    <p>Tutoraggio individuale su Zoom, acquisti online sicuri, uso base dei social media o gestione di file e foto.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Risoluzione Problemi 🛠️</h3>
+                    <p>Pulizia del PC, ottimizzazione della velocità, gestione password, e backup dei dati importanti.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>"Nipote Digitale" (Check-up) 📞</h3>
+                    <p>Servizio di abbonamento settimanale o mensile per un check-up rapido e per rispondere a qualsiasi piccolo dubbio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contatti">
+        <div class="container">
+            <h3>Contatti - Ghellere Lorenzo</h3>
+            <div class="contact-info">
+                <p>
+                    <a href="tel:+393755175034">📞 Telefono: 375 517 5034</a> | 
+                    <a href="mailto:ghellere.lorenzo@gmail.com">📧 Email: ghellere.lorenzo@gmail.com</a>
+                </p>
+            </div>
+            <p style="margin-top: 10px;">&copy; 2025 Tech-Assist Giovani. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
